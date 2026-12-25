@@ -72,6 +72,10 @@ What the saved runs show:
 * The centralised model also moves between epochs (70.3–78.9 % accuracy over epochs 10–30). Its recall is higher than its precision because of the positive-class weight.
 * The two PNG files show accuracy and loss per round for an IID split of the same three set-ups; there the curves stay close together. Only the plots were saved, not the numbers.
 
+| Accuracy per round (IID split) | Loss per round (IID split) |
+|---|---|
+| ![Accuracy per round for the three set-ups](output_agg_stra_iid_accuracy.png) | ![Loss per round for the three set-ups](output_agg_stra_iid_loss.png) |
+
 ## Limitations
 
 * No client-side proximal term, so the `FedProx` run is FedAvg in practice and mu = 1 has no effect.
